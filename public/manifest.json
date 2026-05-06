@@ -1,0 +1,21 @@
+{
+  "name": "HashGuard",
+  "short_name": "HashGuard",
+  "description": "Détection de fichiers altérés via hash cryptographique",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060a12",
+  "theme_color": "#00c9a7",
+  "orientation": "any",
+  "lang": "fr",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["utilities", "productivity"],
+  "shortcuts": [
+    { "name": "Upload",    "url": "/upload",    "description": "Uploader un fichier" },
+    { "name": "Vérifier", "url": "/verify",    "description": "Vérifier l'intégrité" },
+    { "name": "Fichiers", "url": "/dashboard", "description": "Voir tous les fichiers" }
+  ]
+}
